@@ -1,0 +1,136 @@
+/* Form.css */
+
+.fromContainer {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  font-family: 'Segoe UI', sans-serif;
+  box-sizing: border-box;
+}
+
+.fromContainer h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+label {
+  font-weight: 600;
+  color: #444;
+  font-size: 1rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="file"],
+input[type="url"],
+select,
+textarea {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+  background: #fdfdfd;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.gender-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.gender-options label {
+  font-weight: normal;
+  font-size: 0.95rem;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.form-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button[type='button'] {
+  background-color: #f44336;
+  color: white;
+}
+
+button[type='button']:hover {
+  background-color: #d32f2f;
+}
+
+button[type='submit'] {
+  background-color: #4caf50;
+  color: white;
+}
+
+button[type='submit']:hover {
+  background-color: #388e3c;
+}
+
+/* 🔽 Fully responsive for small mobile screens */
+@media (max-width: 480px) {
+  .fromContainer {
+    margin: 15px;
+    padding: 15px;
+  }
+
+  .fromContainer h1 {
+    font-size: 1.5rem;
+  }
+
+  label {
+    font-size: 0.9rem;
+  }
+
+  input,
+  textarea,
+  select {
+    font-size: 0.95rem;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+  }
+
+  button {
+    font-size: 0.95rem;
+  }
+
+  .gender-options {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
